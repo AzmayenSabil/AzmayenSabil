@@ -1,28 +1,68 @@
-<h1 align="center">Hi 👋, I'm Azmayen Sabil</h1>
-<h3 align="center">Software Enginner @ShopUp | Bridging design and code with React, TypeScript, and a love for clean UX.</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=azmayensabil&label=Profile%20views&color=0e75b6&style=flat" alt="azmayensabil" /> </p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=FF4F00&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Azmayen+Sabil+%F0%9F%91%8B;Software+Engineer+%40+ShopUp;I+build+logistics%2C+AI+agents+%26+clean+UX;Talks+to+APIs+more+than+people+%F0%9F%A4%96" alt="Hi, I'm Azmayen Sabil" />
 
-- 🔭 I’m currently working on **RedX**
+**Software Engineer @ShopUp · Dhaka, Bangladesh**<br/>
+I build products end to end: React and TypeScript front ends, Node back ends, and lately AI agents that do real work.
 
-- 🌱 I’m currently learning **Flutter And DevOps**
+[Portfolio](https://azmayensabil.github.io/) · [Resume](https://flowcv.com/resume/6bhs0u79wr) · [Email](mailto:azmayensabil@gmail.com)
 
-- 📫 How to reach me **azmayensabil@gmail.com**
+</div>
 
-- 📄 Know about my experiences [https://flowcv.com/resume/6bhs0u79wr](https://flowcv.com/resume/6bhs0u79wr)
+---
 
-- ⚡ Fun fact **Talks to APIs more than people 🤖**
+```ts
+const azmayen = {
+  now:       "Shipping logistics software at ShopUp (RedX)",
+  building:  "OpenTunnel: AI agent workflows that run on your own machine",
+  stack:     ["TypeScript", "React", "Next.js", "Node", "PostgreSQL", "React Native"],
+  exploring: ["AI agents + MCP", "Flutter", "DevOps"],
+  funFact:   "talks to APIs more than people 🤖",
+};
+```
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/https://www.facebook.com/azmayenfayek.sabil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/azmayenfayek.sabil" height="30" width="40" /></a>
+### 🛠 Toolbox
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind,postgres,mongodb,redis,docker,githubactions,flutter,py,java,cpp,git,figma&perline=9" alt="Skills" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### 🚀 Things I've built
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=azmayensabil&show_icons=true&locale=en&layout=compact" alt="azmayensabil" /></p>
+| | |
+| --- | --- |
+| 🤖 **OpenTunnel** | Multi-tenant SaaS for AI agent workflows: a web control plane schedules runs, a runner on your computer carries them out. |
+| 🚚 **[BidMyTruck](https://github.com/AzmayenSabil/FTLLagbeShopUp)** | React Native app where companies post loads and truck owners bid for them. |
+| 🎙️ **[Barta AI](https://github.com/AzmayenSabil/Barta-AI)** | Meeting notes in Bangla, Banglish and English: who said what, key points, and tasks with owners and deadlines. |
+| 🩺 **[MedAid](https://github.com/AzmayenSabil/Medaid-Assistant-App-Python-React)** | Healthcare assistant and LLM thesis: from symptoms to doctors, tests and appointments. |
+| 📰 **[ABSA research](https://github.com/AzmayenSabil/Towards_Israel_Palestine_Conflict_Using_ABSA_NLP)** | Aspect-based sentiment analysis of news comments on the Israel–Palestine conflict. |
+| 🧩 **[Coding Patterns](https://github.com/AzmayenSabil/Coding-Pattern--ProblemSolving)** | LeetCode solutions sorted by pattern, so you learn the pattern and not just the problem. |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=azmayensabil&show_icons=true&locale=en" alt="azmayensabil" /></p>
+<details>
+<summary>🎮 <b>Side quests</b>: games I made while learning</summary>
+<br/>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=azmayensabil&" alt="azmayensabil" /></p>
+- **[Angry Spartan](https://github.com/AzmayenSabil/Angry-Spartan)**: a 2D platformer in C++ with levels, enemy types and a health bar
+- **[Brick Breaker](https://github.com/AzmayenSabil/Brick-Breaker-Game)**: a brick breaker in Java Swing
+- **[Tic-Tac-Toe](https://github.com/AzmayenSabil/TIC-TAC-TOE)**: themes, difficulty levels and a computer opponent, built on SOLID principles
+- **[Click & Kill](https://github.com/AzmayenSabil/CLICK-AND-KILL-GAME)**: squash the bug for points (C++ and SFML)
+
+</details>
+
+### 📊 Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AzmayenSabil&show_icons=true&hide_border=true&theme=transparent&title_color=FF4F00&icon_color=FF4F00&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=AzmayenSabil&hide_border=true&theme=transparent&ring=FF4F00&fire=FF4F00&currStreakLabel=FF4F00" alt="Streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzmayenSabil/AzmayenSabil/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/AzmayenSabil/AzmayenSabil/output/snake.svg" alt="Snake eating my contributions" />
+  </picture>
+</p>
+
+<div align="center">
+  <sub>Currently reading the docs so you don't have to · <img src="https://komarev.com/ghpvc/?username=azmayensabil&label=visitors&color=FF4F00&style=flat-square" alt="visitors" /></sub>
+</div>
